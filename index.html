@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakeaholic | Crafted with love. Baked with care.</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Indulge in premium, handcrafted cakes at Bakeaholic. Crafted with love, baked with care. Explore our chocolate truffles, red velvet, exotics, and custom delights. Order directly via WhatsApp.">
+    <meta name="keywords" content="bakery, cakes, chocolate truffle, red velvet, custom cakes, wedding cakes, Bakeaholic, order cake online, WhatsApp cake order">
+    <meta name="author" content="Bakeaholic">
+    
+    <!-- Open Graph (Facebook/WhatsApp Share preview) -->
+    <meta property="og:title" content="Bakeaholic | Handcrafted Premium Cakes">
+    <meta property="og:description" content="Crafted with love. Baked with care. Explore 30+ exquisite cake flavors and order instantly via WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./assets/hero_cake.png">
+    
+    <!-- Google Fonts: Playfair Display (Serif Headings) & Outfit (Modern Sans Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons CDN for Classy Vectors -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon Icon -->
+    <link rel="icon" type="image/jpg" href="./assets/logo.jpg">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="./assets/logo.jpg" alt="Bakeaholic Logo" class="logo-img" style="height: 44px; width: 44px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--color-gold-base);">
+                <span class="logo-text">Bakeaholic <i class='bx bxs-sparkles logo-sparkle'></i></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#menu-section" class="nav-link">Cake Menu</a>
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-trigger-btn" id="cartTrigger" aria-label="Open Cart">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <i class='bx bx-menu-alt-right'></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-badge">
+                    <span>SINCE 2019</span> <!-- EDIT_YEAR_HERE: Change the year easily here -->
+                </div>
+                <h1 class="hero-title">Bakeaholic</h1>
+                <p class="hero-tagline">Crafted with love. Baked with care.</p>
+                <p class="hero-subtitle">Indulge in our luxurious selection of 30 handcrafted cake masterpieces. Perfect sweetness, baked with premium ingredients, delivered straight to your celebrations.</p>
+                <div class="hero-ctas">
+                    <a href="#menu-section" class="btn btn-primary btn-lg">Explore Menu <i class='bx bx-right-arrow-alt'></i></a>
+                    <a href="#contact" class="btn btn-outline btn-lg">Find Us</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <p>Scroll down</p>
+            </div>
+        </section>
+
+        <!-- Feature Highlights Section -->
+        <section class="features-section">
+            <div class="container grid-3">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class='bx bxs-heart'></i>
+                    </div>
+                    <h3>Handcrafted with Love</h3>
+                    <p>Every cake is baked from scratch with absolute dedication, ensuring a rich flavor and perfect, moist texture in every slice.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class='bx bxs-cookie'></i>
+                    </div>
+                    <h3>Premium Ingredients</h3>
+                    <p>Only the finest grade chocolate, rich cream, natural fruits, and organic extracts enter our kitchen. No compromises on quality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class='bx bxl-whatsapp'></i>
+                    </div>
+                    <h3>Instant WhatsApp Order</h3>
+                    <p>Simply select your favorite cake, customize your weight, add a message, and place your order straight to our WhatsApp chat instantly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Cake Menu Section -->
+        <section id="menu-section" class="menu-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Our Creations</span>
+                    <h2>The Cake Gallery</h2>
+                    <p class="section-desc">Choose from our selected palette of 30 delicious flavors, handcrafted for every sweet craving and special occasion.</p>
+                </div>
+
+                <!-- Search & Filters Container -->
+                <div class="menu-controls">
+                    <div class="search-box">
+                        <i class='bx bx-search search-icon'></i>
+                        <input type="text" id="menuSearch" placeholder="Search by cake name (e.g. Red Velvet, Truffle)...">
+                        <button class="clear-search-btn" id="clearSearch" style="display:none;"><i class='bx bx-x'></i></button>
+                    </div>
+
+                    <div class="filter-wrapper">
+                        <div class="filter-pills" id="filterPills">
+                            <button class="filter-pill active" data-category="all">All Cakes</button>
+                            <button class="filter-pill" data-category="Chocolate">Chocolate & Nuts</button>
+                            <button class="filter-pill" data-category="Velvet">Velvet & Creams</button>
+                            <button class="filter-pill" data-category="Fruity">Fruity & Exotic</button>
+                            <button class="filter-pill" data-category="Classics">Classics & Specials</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cakes Grid -->
+                <div class="cakes-grid" id="cakesGrid">
+                    <!-- Cards will be dynamically inserted here via JS -->
+                    <div class="loading-state">
+                        <i class='bx bx-loader-alt bx-spin'></i>
+                        <p>Preparing our exquisite menu...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section id="about" class="about-section">
+            <div class="container grid-2">
+                <div class="about-image-wrapper">
+                    <img src="./assets/vanilla_gold.png" alt="Classy Bakeaholic Cake Setup" class="about-image">
+                    <div class="experience-badge">
+                        <span class="exp-number">100%</span>
+                        <span class="exp-text">Pure Cream & Love</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="sub-title">The Bakeaholic Story</span>
+                    <h2>Crafted with love. Baked with care.</h2>
+                    <p>At Bakeaholic, baking isn't just a process—it's an art form. We believe that a cake is the centerpiece of life's most precious celebrations. That's why we pour meticulous care, passion, and artistic elegance into every single creation we bake.</p>
+                    <p>From the decadent depths of our signature Chocolate Truffle to the delicate light crumbles of our signature Red Velvet, we strive to make every bite a memorable experience. Every frosting swirl, every sprinkle of gold leaf, and every rich layer is balanced to absolute perfection.</p>
+                    
+                    <div class="about-badges">
+                        <div class="badge-item">
+                            <i class='bx bx-check-circle'></i>
+                            <span>Fresh Daily</span>
+                        </div>
+                        <div class="badge-item">
+                            <i class='bx bx-check-circle'></i>
+                            <span>Custom Message Option</span>
+                        </div>
+                        <div class="badge-item">
+                            <i class='bx bx-check-circle'></i>
+                            <span>Strict Hygiene</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Order Banner -->
+        <section class="custom-banner">
+            <div class="container custom-banner-container">
+                <div class="custom-text">
+                    <h2>Looking for something entirely custom?</h2>
+                    <p>We craft bespoke wedding cakes, multi-tier anniversary centerpieces, and unique theme cakes. Let's discuss your dream design over a chat.</p>
+                </div>
+                <div class="custom-actions">
+                    <a href="https://wa.me/919400242124?text=Hi%20Bakeaholic!%20I'm%20interested%20in%20ordering%20a%20custom-designed%20cake." target="_blank" class="btn btn-accent btn-lg"><i class='bx bxl-whatsapp'></i> Chat For Custom Cake</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Slide-out Shopping Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="cart-close-btn" id="cartClose" aria-label="Close Cart">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+
+        <div class="cart-body" id="cartBody">
+            <!-- Cart items will be loaded dynamically here -->
+            <div class="cart-empty-state">
+                <i class='bx bx-shopping-bag'></i>
+                <p>Your bag is empty.</p>
+                <a href="#menu-section" class="btn btn-secondary btn-sm" id="emptyCartGoToMenu">Explore Cakes</a>
+            </div>
+        </div>
+
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="order-details-form">
+                <h4>Order Details</h4>
+                
+                <div class="form-group">
+                    <label for="orderType">Type of Order</label>
+                    <select id="orderType" class="form-select">
+                        <option value="pickup">Self-Pickup at Bakery</option>
+                        <option value="delivery" selected>Home Delivery</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="deliveryDateTime">Preferred Date & Time</label>
+                    <input type="datetime-local" id="deliveryDateTime" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerName">Your Name</label>
+                    <input type="text" id="customerName" class="form-input" placeholder="e.g., Akhil" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="deliveryAddress" id="addressLabel">Delivery Address</label>
+                    <textarea id="deliveryAddress" class="form-textarea" placeholder="Enter complete address..." rows="2"></textarea>
+                </div>
+            </div>
+
+            <div class="cart-totals">
+                <div class="total-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">₹0</span>
+                </div>
+                <div class="total-row delivery-row" id="deliveryRow">
+                    <span>Delivery Charge</span>
+                    <span class="free-text">FREE</span>
+                </div>
+                <div class="total-row grand-total-row">
+                    <span>Total Amount</span>
+                    <span id="cartGrandTotal">₹0</span>
+                </div>
+            </div>
+
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+                <i class='bx bxl-whatsapp'></i> Send Order via WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Sticky Notification Toast -->
+    <div class="toast-notification" id="toast">
+        <i class='bx bx-check-circle'></i>
+        <span id="toastMessage">Added to order successfully!</span>
+    </div>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="./assets/logo.jpg" alt="Bakeaholic Logo" class="logo-img" style="height: 44px; width: 44px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--color-gold-base);">
+                    <span class="logo-text">Bakeaholic <i class='bx bxs-sparkles logo-sparkle'></i></span>
+                </a>
+                <p class="footer-tagline">Crafted with love. Baked with care.</p>
+                <p class="footer-about">We specialize in luxurious, fresh cakes made using premium ingredients. Turn your celebrations into delightful memories with us.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/bakeaholic2025?igsh=MTZka20zYTNzZmV0dw==" target="_blank" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://wa.me/919400242124" target="_blank" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu-section">Our Cake Menu</a></li>
+                    <li><a href="#about">Our Story & Ingredients</a></li>
+                    <li><a href="https://wa.me/919400242124?text=Hi%20Bakeaholic!%20I'm%20interested%20in%20inquiring%20about%20cakes." target="_blank">Inquire Now</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Get In Touch</h4>
+                <p class="contact-item">
+                    <i class='bx bxs-phone'></i>
+                    <span>
+                        <a href="tel:+919400242124">94002 42124</a>
+                    </span>
+                </p>
+                <p class="contact-item">
+                    <i class='bx bxs-envelope'></i>
+                    <span>anlyct1@gmail.com</span>
+                </p>
+                <p class="contact-item">
+                    <i class='bx bxs-map'></i>
+                    <span>Bakeaholic Pastries & Confectionery,<br>Main Road, City Center</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Bakeaholic. All rights reserved. | Since 2019</p>
+                <p class="credit">Crafted with love. Baked with care.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript File -->
+    <script src="app.js"></script>
+</body>
+</html>
